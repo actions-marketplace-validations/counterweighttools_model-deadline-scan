@@ -1,0 +1,55 @@
+name: Model Deadline Scan
+description: >-
+  Fail CI when your code references AI model IDs with announced retirement
+  dates (OpenAI, Anthropic, Google). Stdlib Python, no network, no telemetry.
+author: Counterweight
+branding:
+  icon: calendar
+  color: orange
+
+inputs:
+  path:
+    description: Path(s) to scan, space-separated. Default: the repo root.
+    required: false
+    default: "."
+  fail-on:
+    description: >-
+      Severity that fails the build: critical (deadline passed or shutdown
+      imminent per scanner rules), soon (critical + near-term), or any.
+    required: false
+    default: "critical"
+  python-version:
+    description: Python version for actions/setup-python.
+    required: false
+    default: "3.12"
+
+outputs:
+  findings:
+    description: Number of findings at or above the fail-on severity.
+    value: ${{ steps.scan.outputs.findings }}
+
+runs:
+  using: composite
+  steps:
+    - name: Set up Python
+      uses: actions/setup-python@v5
+      with:
+        python-version: ${{ inputs.python-version }}
+
+    - name: Run model deadline scan
+      id: scan
+      shell: bash
+      run: |
+        set +e
+        python3 "${{ github.action_path }}/model_deadline_scan.py" \
+          ${{ inputs.path }} --fail-on "${{ inputs.fail-on }}"
+        code=$?
+        set -e
+        if [ "$code" -eq 2 ]; then
+          echo "::error::Model Deadline Scan: usage error (exit 2). Check the action inputs."
+          exit 2
+        fi
+        # Exit 1 from the scanner = findings at/above fail-on severity.
+        # The scanner prints the per-finding lines (model id, deadline,
+        # days left, replacement) and the playbook link itself.
+        exit "$code"

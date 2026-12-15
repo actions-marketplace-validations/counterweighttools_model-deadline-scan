@@ -210,7 +210,8 @@ def render_text(findings, files_scanned, today):
     out.append("")
     out.append("Next: migrate critical first, then soon. Paid playbooks cover "
                "per-provider steps, parameter changes, and budget re-checks: "
-               "Deadline Migration Triage by Counterweight.")
+               "Deadline Migration Triage by Counterweight — "
+               "https://counterweighttools.gumroad.com/l/siustw")
     return "\n".join(out)
 
 

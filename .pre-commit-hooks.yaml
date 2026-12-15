@@ -1,0 +1,9 @@
+- id: model-deadline-scan
+  name: Model Deadline Scan (retiring AI model IDs)
+  description: >-
+    Fails the commit when staged files reference AI model IDs with announced
+    retirement dates. Stdlib Python, no network.
+  entry: model_deadline_scan.py --fail-on critical
+  language: script
+  types: [file]
+  pass_filenames: true
