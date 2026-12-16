@@ -9,7 +9,7 @@ branding:
 
 inputs:
   path:
-    description: Path(s) to scan, space-separated. Default: the repo root.
+    description: "Path(s) to scan, space-separated. Default: the repo root."
     required: false
     default: "."
   fail-on:
@@ -22,11 +22,6 @@ inputs:
     description: Python version for actions/setup-python.
     required: false
     default: "3.12"
-
-outputs:
-  findings:
-    description: Number of findings at or above the fail-on severity.
-    value: ${{ steps.scan.outputs.findings }}
 
 runs:
   using: composite
