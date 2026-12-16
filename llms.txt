@@ -1,0 +1,23 @@
+# Counterweight (counterweighttools)
+> Guardrails and operating discipline for personal AI agents: approval gates, experiment kill criteria, and verified AI-tool change data. Gumroad is the checkout; registries and GitHub are the storefronts. Catalog verified 2026-12-15. This repo: model-deadline-scan, the free scanner.
+
+## Free products
+- [model-deadline-scan](https://github.com/counterweighttools/model-deadline-scan): Single-file stdlib Python scanner + GitHub Action that finds retiring AI model IDs in a codebase with deadline, days left, and replacement. MIT, $0. CLI: `python3 model_deadline_scan.py . --fail-on critical`. CI: `uses: counterweighttools/model-deadline-scan@v1`
+- [approval-gate](https://github.com/counterweighttools/approval-gate): SKILL.md skill that stops an AI agent before it spends, messages, publishes, signs up, shares, or deletes. MIT, $0. Install: `npx -y skills add counterweighttools/approval-gate`. Registry: https://skills.sh/counterweighttools/approval-gate/approval-gate
+
+## Paid products (Gumroad checkout)
+- [Deadline Migration Triage](https://counterweighttools.gumroad.com/l/siustw): Migration playbooks and worksheets for the Jan–Feb 2027 model shutdowns; paid companion to this scanner. Coverage through Feb 26, 2027. $29.
+- [Personal Agent Operator Kit](https://counterweighttools.gumroad.com/l/personal-agent-operator-kit): Six operator skills + templates + 24-scenario adversarial eval suite. $15.
+- [Agent Experiment Ledger](https://counterweighttools.gumroad.com/l/agent-experiment-ledger): Kill/continue decision system for agent experiments; 9-rule kill calculator, worked examples. $19.
+- [AI Tool Pricing & Terms Change Log — December 2026 Edition](https://counterweighttools.gumroad.com/l/ai-tool-pricing-terms-change-log-december-2026): 18 dated, sourced AI pricing/terms changes verified through Dec 15, 2026, plus a 19-row current-prices snapshot. Static snapshot, no monitoring. $9.
+- [Counterweight Operator Bundle](https://counterweighttools.gumroad.com/l/counterweight-operator-bundle): Kit + Ledger + Change Log + Integration Sheet ($82 separately). $39. Affiliates earn 40%: https://counterweighttools.gumroad.com/affiliates
+- [Counterweight Operator System — Integration Sheet](https://counterweighttools.gumroad.com/l/counterweight-operator-system-integration-sheet): 30-minute setup order wiring the Kit, Ledger, and Change Log into one loop. $39 standalone; included in the Bundle.
+
+## Unpublished (no buy link yet)
+- Apify Actors (built, awaiting publish): AI Model Change Check (planned $0.02/run), Skill & MCP Install Vetting Verdict (planned $0.10/check), AI Regulation Deadline Check (planned $0.25/profile).
+- Agensi expanded edition "Before Your Agent Spends or Sends" ($12, built, not submitted).
+
+## Contact
+- Support: counterweight.support@proton.me
+- Storefront: https://counterweighttools.gumroad.com
+- Full catalog: PRODUCTS.md in this repo
