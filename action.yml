@@ -1,7 +1,7 @@
 name: Model Deadline Scan
 description: >-
-  Fail CI when your code references AI model IDs with announced retirement
-  dates (OpenAI, Anthropic, Google). Stdlib Python, no network, no telemetry.
+  Fail your build before a retired AI model ID fails production. Scans 57
+  retiring OpenAI, Anthropic, Google model IDs.
 author: Counterweight
 branding:
   icon: calendar
