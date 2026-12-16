@@ -13,8 +13,15 @@
 - [Counterweight Studio](https://counterweighttools.gumroad.com/l/qapzr): The full Operator Bundle under a 10-seat team license, plus the gate.py enforcement prototype (461 lines, 22 tests; Studio-only) and the January 2027 Change Log edition free when published. $99.
 - [CSV Cleaner Tool](https://counterweighttools.gumroad.com/l/pyixey): Clean messy CSVs offline, with audit log, dedupe & review queue. Single-file stdlib Python, 42-test golden suite included, free sample bundle on the listing. $29.
 
+## Live on Apify (pay-per-run Actors)
+- [AI Regulation Deadline Check](https://apify.com/counterweighttools/my-actor): Dated AI-regulation obligations by jurisdiction and product type. Free to run during the launch period; standard pricing $0.25 per profile.
+- [Skill Vetting Verdict](https://apify.com/counterweighttools/skill-vetting-verdict): INSTALL / PIN-AND-INSTALL / DO NOT INSTALL verdicts for skills and MCP servers. Free to run during the launch period; standard pricing $0.10 per check.
+- [AI Model Change Check](https://apify.com/counterweighttools/ai-model-change-check): Per-run price check/diff for AI model pricing and deadlines. Free to run during the launch period; standard pricing $0.02 per run.
+- [Pin Drift Check](https://apify.com/counterweighttools/pin-drift-check): Detects drift in a pinned agent skill or MCP server since the pin was recorded. Free to run during the launch period; standard pricing $0.05 per check.
+- [CSV Cleanup, Verified](https://apify.com/counterweighttools/csv-cleanup-verified): The Cleanup Kit engine as a hosted Actor — cleans messy CSVs with audit log, review queue, and amount reconciliation. Free to run during the launch period; standard pricing $0.10 per 1,000 rows.
+- More Actors are in the publish queue.
+
 ## Unpublished (no buy link yet)
-- Apify Actors (publish in progress, Dec 16, 2026): AI Model Change Check (planned $0.02/run), Skill & MCP Install Vetting Verdict (planned $0.10/check), AI Regulation Deadline Check (planned $0.25/profile).
 - Agensi edition "Agent Approval Checklist: Before It Spends or Sends" ($12, edition 1.1.0, built, not submitted).
 
 ## Contact
