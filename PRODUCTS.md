@@ -93,14 +93,27 @@ Gumroad is the checkout only. Last verified: 2026-12-16.
 - Price: $29
 - Buy: https://counterweighttools.gumroad.com/l/pyixey
 
-## Not yet published (no buy link — do not route buyers)
+## Live on Apify (pay-per-run Actors)
 
-### Apify Actors (publishing in progress)
-- AI Model Change Check — planned $0.02/run.
-- Skill & MCP Install Vetting Verdict — planned $0.10/check.
-- AI Regulation Deadline Check — planned $0.25/profile.
-- Status: built and adversarially reviewed; Apify publish in progress
-  (Dec 16, 2026). No live listing yet — do not route buyers.
+### Apify Actors
+- AI Regulation Deadline Check — free to run during the launch period;
+  standard pricing $0.25 per profile.
+  Run: https://apify.com/counterweighttools/my-actor
+- Skill Vetting Verdict — free to run during the launch period;
+  standard pricing $0.10 per check.
+  Run: https://apify.com/counterweighttools/skill-vetting-verdict
+- AI Model Change Check — free to run during the launch period;
+  standard pricing $0.02 per run.
+  Run: https://apify.com/counterweighttools/ai-model-change-check
+- Pin Drift Check — free to run during the launch period;
+  standard pricing $0.05 per check.
+  Run: https://apify.com/counterweighttools/pin-drift-check
+- CSV Cleanup, Verified — free to run during the launch period;
+  standard pricing $0.10 per 1,000 rows.
+  Run: https://apify.com/counterweighttools/csv-cleanup-verified
+- More Actors are in the publish queue.
+
+## Not yet published (no buy link — do not route buyers)
 
 ### Agensi edition — "Agent Approval Checklist: Before It Spends or Sends"
 - Price: $12 (edition 1.1.0) — Status: built, not yet submitted
